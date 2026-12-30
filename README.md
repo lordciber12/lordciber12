@@ -78,6 +78,20 @@ I build **free, open-source apps** with a dark UI that solve real problems for g
 - [affiliate-link-auditor](https://github.com/lordciber12/affiliate-link-auditor)
 - [app-repo-template](https://github.com/lordciber12/app-repo-template)
 
+## Apoya el proyecto / Support
+
+Si estas apps te sirvieron, puedes apoyar su desarrollo. Totalmente opcional, nunca obligatorio.
+
+If these apps helped you, you can support their development. Totally optional.
+
+<div align="center">
+
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?business=selementx12%40gmail.com&no_recurring=0&currency_code=USD)
+
+</div>
+
+Ko-fi and GitHub Sponsors: coming soon / proximamente
+
 ---
 
 <div align="center"><sub>© 2026 Anthony Atencio / Elementx Corporation. Unofficial projects, not affiliated with Valve, Epic Games, Libretro or any game platform.</sub></div>
