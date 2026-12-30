@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
+<title id="t">lordciber12 - Free, open-source apps with a dark UI</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d1117" stop-opacity="0"/><stop offset="1" stop-color="#0d1117" stop-opacity="1"/></linearGradient>
+<radialGradient id="glow" cx=".85" cy=".2" r=".7"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".35"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx=".05" cy=".95" r=".6"><stop offset="0" stop-color="#22d3ee" stop-opacity=".22"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#30363d" stroke-width="1" opacity=".55"/></pattern>
+</defs>
+<rect width="1200" height="300" fill="#0d1117"/>
+<rect width="1200" height="300" fill="url(#grid)"/>
+<rect width="1200" height="300" fill="url(#glow)"/>
+<rect width="1200" height="300" fill="url(#glow2)"/>
+<g opacity=".9">
+<rect x="930" y="50" width="200" height="130" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2" transform="rotate(8 1030 115)"/>
+<rect x="960" y="82" width="64" height="64" rx="14" fill="url(#g)" transform="rotate(8 1030 115)"/>
+<rect x="1036" y="90" width="76" height="10" rx="5" fill="#e6edf3" opacity=".8" transform="rotate(8 1030 115)"/>
+<rect x="1036" y="112" width="58" height="8" rx="4" fill="#8b949e" opacity=".7" transform="rotate(8 1030 115)"/>
+<rect x="1036" y="140" width="76" height="20" rx="6" fill="#3fb950" transform="rotate(8 1030 115)"/>
+<circle cx="1110" cy="230" r="46" fill="none" stroke="url(#g)" stroke-width="3" opacity=".7"/>
+<circle cx="1110" cy="230" r="26" fill="none" stroke="url(#g)" stroke-width="2" opacity=".5"/>
+</g>
+<rect x="60" y="62" width="8" height="112" rx="4" fill="url(#g)"/>
+<text x="90" y="128" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="82" font-weight="800" fill="url(#g)">lordciber12</text>
+<text x="92" y="180" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#e6edf3">Free, open-source apps with a dark UI that solve real problems</text>
+<text x="92" y="214" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#8b949e">Apps gratis de código abierto con interfaz oscura que resuelven problemas reales</text>
+<rect x="0" y="294" width="1200" height="6" fill="url(#g)"/>
+</svg>
